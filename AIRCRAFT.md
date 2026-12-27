@@ -1,5 +1,7 @@
 # Aircraft: Released, In Progress and Ideas
 
+**Aircraft** · [Ground Vehicles](GROUND_VEHICLES.md) · [Watercraft](WATERCRAFT.md)
+
 Wondering if a certain aircraft is coming? This is the list. It shows what's out, what I'm working on, and what I'm thinking about. **Nothing here is a promise or a schedule.** Plans change, and an idea can sit for a long time before I start on it.
 
 All mods are built for Vehicle Framework, VTOL Vehicle and the Supplemental Framework for VTOL Vehicle.
