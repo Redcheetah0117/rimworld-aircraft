@@ -21,7 +21,7 @@ Vehicles are grouped by country, then by type. Within each table they're sorted 
 | ✅ Released | Out on the Steam Workshop. |
 | 🔧 In progress | Being built right now. |
 | 📋 Planned | Decided; work hasn't really started. |
-| 💡 Interested | I like the idea and may make it someday. |
+| 💡 Interested | I like the idea and may make it someday, or saw a suggestion someone left and agreed. |
 
 <!--
 Adding a vehicle:
