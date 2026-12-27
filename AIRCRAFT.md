@@ -1,0 +1,77 @@
+# Aircraft: Released, In Progress and Ideas
+
+Wondering if a certain aircraft is coming? This is the list. It shows what's out, what I'm working on, and what I'm thinking about. **Nothing here is a promise or a schedule.** Plans change, and an idea can sit for a long time before I start on it.
+
+All mods are built for Vehicle Framework, VTOL Vehicle and the Supplemental Framework for VTOL Vehicle.
+
+## 💬 Suggest an aircraft
+
+Have an aircraft you'd like to see? **[Suggest it here](https://forms.gle/dDyZWwK948fM8waY9)**.
+
+The suggestions most likely to get made say what the aircraft would *do* in RimWorld: a role, an upgrade idea, or something no other aircraft covers yet.
+
+## How to read this list
+
+Aircraft are grouped by country, then by type. Within each table they're sorted by status, in this order:
+
+| Status | Meaning |
+|---|---|
+| ✅ Released | Out on the Steam Workshop. |
+| 🔧 In progress | Being built right now. |
+| 📋 Planned | Decided; work hasn't really started. |
+| 💡 Interested | I like the idea and may make it someday. |
+
+<!--
+Adding an aircraft:
+1. Find its country (##) and type (###). Add either section if it doesn't exist yet.
+2. Copy a row and set the status emoji + label from the table above.
+3. Mod column: the Workshop title, linked to its page, or a dash if there's no mod.
+4. Keep notes to one or two short sentences.
+5. Sort rows by status (Released, In progress, Planned, Interested), then alphabetically.
+-->
+
+---
+
+## 🇺🇸 United States
+
+### Light & Scout Helicopters
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Bell H-13 Sioux | ✅ Released | [*H-13 Sioux*](https://steamcommunity.com/sharedfiles/filedetails/?id=3857967568) | Korea-era bubble-canopy helicopter. Stretchers for casualty evacuation, recon and twin M60 overwatch. |
+| Boeing MH-6 Little Bird | ✅ Released | [*MH-6 Little Bird*](https://steamcommunity.com/sharedfiles/filedetails/?id=3858716597) | Light transport or pylon gunship. Choose benches or weapons on each side. |
+
+### Transport & Utility Helicopters
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Bell UH-1 Iroquois "Huey" | ✅ Released | [*UH-1 Huey*](https://steamcommunity.com/sharedfiles/filedetails/?id=3860255591) | Build a UH-1B, then convert it into a gunship, transport or experimental variant. |
+| Sikorsky UH-60 Black Hawk | ✅ Released | [*UH-60 Black Hawk Family*](https://steamcommunity.com/sharedfiles/filedetails/?id=3861438635) | Build a UH-60A, then convert it into a transport, gunship, assault, rescue, command, EW or stealth variant. |
+| Bell UH-1Y Venom | 📋 Planned | — | The modernised twin-engine Huey. Details still being decided. |
+
+### Drones
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Boeing MQ-25 Stingray | 🔧 In progress | *Drone Pack* (flight testing) | Uncrewed jet that launches from a beacon runway, holds a map open from the air and refuels probe-equipped aircraft in flight. |
+| General Atomics MQ-9 Reaper | 🔧 In progress | *Drone Pack* (flight testing) | Long-endurance drone for the same pack. |
+
+---
+
+## 🇫🇷 France
+
+### Light & Scout Helicopters
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Aérospatiale SA 342 Gazelle | ✅ Released | [*SA 342 Gazelle*](https://steamcommunity.com/sharedfiles/filedetails/?id=3864006961) | Fast light scout with HOT anti-tank missiles, cannon, rockets and paint schemes. |
+
+---
+
+## 🇷🇺 Russia
+
+### Transport & Utility Helicopters
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Kamov Ka-226 | 🔧 In progress | — | Coaxial-rotor light utility helicopter with swappable passenger, cargo and other cabin modules. |
