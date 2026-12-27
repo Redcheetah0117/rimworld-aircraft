@@ -54,7 +54,8 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Boeing MQ-25 Stingray | 🔧 In progress | *Drone Pack* (flight testing) | Uncrewed jet that launches from a beacon runway, holds a map open from the air and refuels probe-equipped aircraft in flight. |
-| General Atomics MQ-9 Reaper | 🔧 In progress | *Drone Pack* (flight testing) | Long-endurance drone for the same pack. |
+| General Atomics MQ-9 Reaper | 🔧 In progress | *Drone Pack* (flight testing) | Long-endurance drone for the same pack. Hellfire missiles are planned. |
+| Northrop Grumman MQ-8 Fire Scout | 📋 Planned | *Drone Pack* | Uncrewed helicopter that needs no runway, for the same pack. |
 
 ---
 
