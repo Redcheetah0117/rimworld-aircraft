@@ -55,9 +55,9 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Boeing MQ-25 Stingray | 🔧 In progress | *Drone Pack* (flight testing) | Uncrewed jet that launches from a beacon runway, holds a map open from the air and refuels probe-equipped aircraft in flight. |
-| General Atomics MQ-9 Reaper | 🔧 In progress | *Drone Pack* (flight testing) | Long-endurance drone for the same pack. Hellfire missiles and GBU-12 500lb laser-guided bombs. |
-| Northrop Grumman MQ-8 Fire Scout | 🔧 In progress | *Drone Pack* (flight testing) | Uncrewed scout helicopter that needs no runway, for the same pack. |
+| Boeing MQ-25 Stingray | ✅ Released | [*Military Drone Pack: Stingray, Reaper & Fire Scout*](https://steamcommunity.com/sharedfiles/filedetails/?id=3864709926) | Uncrewed jet that launches from a beacon runway, holds a map open from the air and refuels probe-equipped aircraft in flight. |
+| General Atomics MQ-9 Reaper | ✅ Released | [*Military Drone Pack: Stingray, Reaper & Fire Scout*](https://steamcommunity.com/sharedfiles/filedetails/?id=3864709926) | Long-endurance drone for the same pack. Hellfire missiles and GBU-12 500lb laser-guided bombs. |
+| Northrop Grumman MQ-8 Fire Scout | ✅ Released | [*Military Drone Pack: Stingray, Reaper & Fire Scout*](https://steamcommunity.com/sharedfiles/filedetails/?id=3864709926) | Uncrewed scout helicopter that needs no runway, for the same pack. |
 
 ---
 
