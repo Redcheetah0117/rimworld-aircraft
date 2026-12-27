@@ -45,4 +45,16 @@ Section to copy:
 
 ---
 
-*Nothing here yet.*
+## 🇺🇸 United States
+
+### Patrol & Fast Attack
+
+| Watercraft | Status | Mod | Notes |
+|---|---|---|---|
+| RHIB | 💡 Interested | — | Small, fast rigid inflatable boat for patrols and boarding parties. |
+
+### Landing & Transport
+
+| Watercraft | Status | Mod | Notes |
+|---|---|---|---|
+| LCAC | 💡 Interested | — | Hovercraft that carries heavy cargo and vehicles from water straight onto land. |

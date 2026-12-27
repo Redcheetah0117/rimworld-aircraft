@@ -45,4 +45,20 @@ Section to copy:
 
 ---
 
-*Nothing here yet.*
+## 🇺🇸 United States
+
+### Transport & Utility
+
+| Vehicle | Status | Mod | Notes |
+|---|---|---|---|
+| M35 | 💡 Interested | — | The "deuce and a half" 6x6 cargo truck. |
+
+---
+
+## 🇷🇺 Russia
+
+### Transport & Utility
+
+| Vehicle | Status | Mod | Notes |
+|---|---|---|---|
+| Ural-4320 | 💡 Interested | — | Rugged 6x6 off-road army truck. |
