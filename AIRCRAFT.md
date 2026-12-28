@@ -90,3 +90,13 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Mikoyan MiG-29 | 📋 Planned | — | Twin-engine fighter. Details still being decided. |
+
+---
+
+## 🇯🇵 Japan
+
+### Fighter Jets
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Mitsubishi F-2A | 📋 Planned | — | Single-seat multirole fighter developed from the F-16. Details still being decided. |
