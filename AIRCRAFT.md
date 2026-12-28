@@ -59,6 +59,12 @@ Adding an aircraft:
 | General Atomics MQ-9 Reaper | ✅ Released | [*Military Drone Pack: Stingray, Reaper & Fire Scout*](https://steamcommunity.com/sharedfiles/filedetails/?id=3864709926) | Long-endurance drone for the same pack. Hellfire missiles and GBU-12 500lb laser-guided bombs. |
 | Northrop Grumman MQ-8 Fire Scout | ✅ Released | [*Military Drone Pack: Stingray, Reaper & Fire Scout*](https://steamcommunity.com/sharedfiles/filedetails/?id=3864709926) | Uncrewed scout helicopter that needs no runway, for the same pack. |
 
+### Fighter Jets
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| General Dynamics F-16 Fighting Falcon | 📋 Planned | — | Single-engine multirole fighter. Details still being decided. |
+
 ---
 
 ## 🇫🇷 France
@@ -78,3 +84,9 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Kamov Ka-226 | 🔧 In progress | — | Coaxial-rotor light utility helicopter with swappable passenger, cargo and other cabin modules. |
+
+### Fighter Jets
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Mikoyan MiG-29 | 📋 Planned | — | Twin-engine fighter. Details still being decided. |
