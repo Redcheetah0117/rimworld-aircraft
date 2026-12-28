@@ -63,7 +63,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| General Dynamics F-16 Fighting Falcon | 📋 Planned | — | Single-engine multirole fighter. Details still being decided. |
+| General Dynamics F-16 Fighting Falcon | 🔧 In progress | — | Single-seat F-16C. A light multirole fighter you re-arm for the job, with a choice of loadouts. |
 
 ---
 
