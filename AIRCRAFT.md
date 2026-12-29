@@ -64,7 +64,7 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | General Dynamics F-16 Fighting Falcon | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Single-seat F-16C. A light multirole fighter you re-arm for the job, with a choice of loadouts. |
-| McDonnell Douglas F-15 Eagle family | 📋 Planned | — | Two variants in mind: the F-15C interceptor and the F-15E strike fighter, with JSOW, JASSM and guided bombs. Will release alongside other aircraft. |
+| McDonnell Douglas F-15 Eagle family | 🔧 In progress | — | Two aircraft: the F-15C, an interceptor, and the two-seat F-15E strike fighter with JSOW, JASSM and guided bombs. Will release alongside other aircraft. |
 
 ### Bombers
 
