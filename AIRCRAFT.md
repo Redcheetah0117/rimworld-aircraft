@@ -63,7 +63,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| General Dynamics F-16 Fighting Falcon | 🔧 In progress | — | Single-seat F-16C. A light multirole fighter you re-arm for the job, with a choice of loadouts. |
+| General Dynamics F-16 Fighting Falcon | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Single-seat F-16C. A light multirole fighter you re-arm for the job, with a choice of loadouts. |
 
 ---
 
@@ -89,7 +89,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Mikoyan MiG-29 | 🔧 In progress | — | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
+| Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
 
 ---
 
@@ -99,4 +99,4 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Mitsubishi F-2A | 🔧 In progress | — | Single-seat strike fighter developed from the F-16, with a larger wing. Being built to carry heavy missiles against big single targets. |
+| Mitsubishi F-2A | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Single-seat strike fighter developed from the F-16, with a larger wing. Carries heavy missiles against big single targets. |
