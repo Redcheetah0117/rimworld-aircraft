@@ -97,6 +97,7 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
+| Sukhoi Su-34 | 💡 Interested | — | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. A strong contender for the F-15's pack, not final. |
 
 ---
 
@@ -107,3 +108,13 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Mitsubishi F-2A | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Single-seat strike fighter developed from the F-16, with a larger wing. Carries heavy missiles against big single targets. |
+
+---
+
+## 🇬🇧 🇩🇪 🇮🇹 United Kingdom, Germany & Italy
+
+### Fighter Jets
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Panavia Tornado | 💡 Interested | — | Swing-wing strike jet for low-level attacks and area denial. A strong contender for the F-15's pack, not final. |
