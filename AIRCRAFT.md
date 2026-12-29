@@ -99,4 +99,4 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Mitsubishi F-2A | 📋 Planned | — | Single-seat multirole fighter developed from the F-16. Details still being decided. |
+| Mitsubishi F-2A | 🔧 In progress | — | Single-seat strike fighter developed from the F-16, with a larger wing. Being built to carry heavy missiles against big single targets. |
