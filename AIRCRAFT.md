@@ -89,7 +89,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Mikoyan MiG-29 | 📋 Planned | — | Twin-engine fighter. Details still being decided. |
+| Mikoyan MiG-29 | 🔧 In progress | — | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
 
 ---
 
