@@ -48,8 +48,8 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Bell UH-1 Iroquois "Huey" | ✅ Released | [*UH-1 Huey*](https://steamcommunity.com/sharedfiles/filedetails/?id=3860255591) | Build a UH-1B, then convert it into a gunship, transport or experimental variant. |
+| Bell UH-1Y Venom | ✅ Released | [*UH-1Y Venom*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865457339) | The modernised twin-engine Huey: a light assault helicopter with swappable door guns, guided rockets, cabin fits and strike drones that fly indoors. |
 | Sikorsky UH-60 Black Hawk | ✅ Released | [*UH-60 Black Hawk Family*](https://steamcommunity.com/sharedfiles/filedetails/?id=3861438635) | Build a UH-60A, then convert it into a transport, gunship, assault, rescue, command, EW or stealth variant. |
-| Bell UH-1Y Venom | 🔧 In progress | — | The modernised twin-engine Huey: a light assault helicopter with swappable door guns, rocket pods and cabin fits. |
 
 ### Drones
 
