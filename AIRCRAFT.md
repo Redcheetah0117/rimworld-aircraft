@@ -67,7 +67,7 @@ Adding an aircraft:
 | McDonnell Douglas F-15 Eagle family | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Two aircraft: the F-15C, an interceptor, and the two-seat F-15E strike fighter with JSOW, JASSM and guided bombs. |
 | Douglas A-4 Skyhawk | 🔧 In progress | — | The Australian Navy's A-4G: a light bomber that can also refuel other jets in flight. |
 | McDonnell Douglas F-4 Phantom II | 🔧 In progress | — | The F-4E as flown by Australia: a two-seat mix of interceptor and bomber. |
-| LTV A-7 Corsair II | 📋 Planned | — | Single-seat Cold War bomber with a heavy load for its size. |
+| LTV A-7 Corsair II | 🔧 In progress | — | The US Navy's A-7E: a single-seat Cold War bomber with a heavy load for its size. |
 | Lockheed F-117 Nighthawk | 💡 Interested | — | Stealth attack jet that carries its bombs inside. |
 | Lockheed Martin F-22 Raptor | 💡 Interested | — | Stealth air superiority fighter. A maybe. |
 | Lockheed Martin F-35A Lightning II | 💡 Interested | — | Single-seat stealth multirole fighter. |
