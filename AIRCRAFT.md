@@ -117,4 +117,4 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Panavia Tornado | 📋 Planned | — | Swing-wing strike jet for low-level attacks and area denial. Planned for the same pack as the F-15 and Su-34. |
+| Panavia Tornado | 🔧 In progress | — | Swing-wing strike jet for low-level attacks and area denial. Planned for the same pack as the F-15 and Su-34. |
