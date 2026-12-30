@@ -65,6 +65,12 @@ Adding an aircraft:
 |---|---|---|---|
 | General Dynamics F-16 Fighting Falcon | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Single-seat F-16C. A light multirole fighter you re-arm for the job, with a choice of loadouts. |
 | McDonnell Douglas F-15 Eagle family | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Two aircraft: the F-15C, an interceptor, and the two-seat F-15E strike fighter with JSOW, JASSM and guided bombs. |
+| Douglas A-4 Skyhawk | 📋 Planned | — | The Australian Navy's A-4G: a light bomber that can also refuel other jets in flight. |
+| LTV A-7 Corsair II | 📋 Planned | — | Single-seat Cold War bomber with a heavy load for its size. |
+| McDonnell Douglas F-4 Phantom II | 📋 Planned | — | The F-4E as flown by Australia: a two-seat mix of interceptor and bomber. |
+| Lockheed F-117 Nighthawk | 💡 Interested | — | Stealth attack jet that carries its bombs inside. |
+| Lockheed Martin F-22 Raptor | 💡 Interested | — | Stealth air superiority fighter. A maybe. |
+| Lockheed Martin F-35A Lightning II | 💡 Interested | — | Single-seat stealth multirole fighter. |
 
 ### Bombers
 
@@ -98,6 +104,7 @@ Adding an aircraft:
 |---|---|---|---|
 | Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
 | Sukhoi Su-34 | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. |
+| Mikoyan-Gurevich MiG-21 | 📋 Planned | — | Small, fast Cold War interceptor with some light strike. |
 
 ---
 
