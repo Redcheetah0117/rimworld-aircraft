@@ -64,7 +64,7 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | General Dynamics F-16 Fighting Falcon | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Single-seat F-16C. A light multirole fighter you re-arm for the job, with a choice of loadouts. |
-| McDonnell Douglas F-15 Eagle family | 🔧 In progress | — | Two aircraft: the F-15C, an interceptor, and the two-seat F-15E strike fighter with JSOW, JASSM and guided bombs. Will release alongside other aircraft. |
+| McDonnell Douglas F-15 Eagle family | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Two aircraft: the F-15C, an interceptor, and the two-seat F-15E strike fighter with JSOW, JASSM and guided bombs. |
 
 ### Bombers
 
@@ -97,7 +97,7 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
-| Sukhoi Su-34 | 🔧 In progress | — | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. Planned for the same pack as the F-15. |
+| Sukhoi Su-34 | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. |
 
 ---
 
@@ -117,4 +117,4 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Panavia Tornado | 🔧 In progress | — | Swing-wing strike jet for low-level attacks and area denial. Planned for the same pack as the F-15 and Su-34. |
+| Panavia Tornado | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Swing-wing strike jet for low-level attacks and area denial. |
