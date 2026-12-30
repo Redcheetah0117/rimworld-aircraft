@@ -68,9 +68,9 @@ Adding an aircraft:
 | Douglas A-4 Skyhawk | 🔧 In progress | — | The Australian Navy's A-4G: a light bomber that can also refuel other jets in flight. |
 | McDonnell Douglas F-4 Phantom II | 🔧 In progress | — | The F-4E as flown by Australia: a two-seat mix of interceptor and bomber. |
 | LTV A-7 Corsair II | 🔧 In progress | — | The US Navy's A-7E: a single-seat Cold War bomber with a heavy load for its size. |
-| Lockheed F-117 Nighthawk | 💡 Interested | — | Stealth attack jet that carries its bombs inside. |
+| Lockheed F-117 Nighthawk | 🔧 In progress | — | Stealth attack jet that carries its bombs inside. |
+| Lockheed Martin F-35A Lightning II | 📋 Planned | — | Single-seat stealth multirole fighter. |
 | Lockheed Martin F-22 Raptor | 💡 Interested | — | Stealth air superiority fighter. A maybe. |
-| Lockheed Martin F-35A Lightning II | 💡 Interested | — | Single-seat stealth multirole fighter. |
 
 ### Bombers
 
@@ -105,6 +105,7 @@ Adding an aircraft:
 | Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
 | Sukhoi Su-34 | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. |
 | Mikoyan-Gurevich MiG-21 | 🔧 In progress | — | Small, fast Cold War interceptor with some light strike. |
+| Sukhoi Su-57 | 💡 Interested | — | Russian stealth fighter. A maybe. |
 
 ---
 
