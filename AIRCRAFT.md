@@ -69,7 +69,7 @@ Adding an aircraft:
 | McDonnell Douglas F-4 Phantom II | 🔧 In progress | — | The F-4E as flown by Australia: a two-seat mix of interceptor and bomber. |
 | LTV A-7 Corsair II | 🔧 In progress | — | The US Navy's A-7E: a single-seat Cold War bomber with a heavy load for its size. |
 | Lockheed F-117 Nighthawk | 🔧 In progress | — | Stealth attack jet that carries its bombs inside. |
-| Lockheed Martin F-35A Lightning II | 📋 Planned | — | Single-seat stealth multirole fighter. |
+| Lockheed Martin F-35A Lightning II | 🔧 In progress | — | Single-seat stealth multirole fighter. |
 | Lockheed Martin F-22 Raptor | 💡 Interested | — | Stealth air superiority fighter. A maybe. |
 
 ### Bombers
