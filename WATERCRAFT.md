@@ -51,10 +51,11 @@ Section to copy:
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| RHIB | 💡 Interested | — | Small, fast rigid inflatable boat for patrols and boarding parties. |
+| RHIB | 📋 Planned | — | Small, fast rigid inflatable boat for patrols and boarding parties. |
 
 ### Landing & Transport
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
 | LCAC | 💡 Interested | — | Hovercraft that carries heavy cargo and vehicles from water straight onto land. |
+| Semi-submersible | 💡 Interested | — | Rides low in the water to slip troops in under enemy turrets, like a stealth jet at sea. Exact type not picked yet. |
