@@ -113,6 +113,7 @@ Adding an aircraft:
 | Sukhoi Su-34 | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. |
 | Mikoyan-Gurevich MiG-21 | ✅ Released | [*Cold War Classics: A-4, A-7, F-4 & MiG-21*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866873789) | Small, fast Cold War interceptor with some light strike. |
 | Sukhoi Su-57 | ✅ Released | [*Stealth Fighter Pack: F-117, F-35, F-22 & Su-57*](https://steamcommunity.com/sharedfiles/filedetails/?id=3867425943) | Russian stealth fighter that trades some stealth for more missiles. |
+| Sukhoi Su-27M | 📋 Planned | — | Upgraded Su-27 with canards beside the cockpit. |
 
 ### Bombers
 
