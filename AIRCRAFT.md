@@ -151,4 +151,4 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Saab 340 AEW&C | 📋 Planned | — | Small twin-propeller radar plane with a long bar-shaped radar on its back. For a future AWACS pack. |
+| Saab 340 AEW&C | 🔧 In progress | — | Small twin-propeller radar plane with a long bar-shaped radar on its back. For a future AWACS pack. |
