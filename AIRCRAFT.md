@@ -78,6 +78,13 @@ Adding an aircraft:
 |---|---|---|---|
 | Northrop Grumman B-2 Spirit | ✅ Released | [*B-2 Spirit*](https://steamcommunity.com/sharedfiles/filedetails/?id=3867017808) | Full-size stealth bomber, 30 cells across. Cruise missiles, 16 guided bombs, or two giant bombs for breaking mountain bases. |
 
+### Airborne Early Warning (AWACS)
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Boeing E-3 Sentry | 📋 Planned | — | Four-engine jet with a large radar dish on its back. For a future AWACS pack. |
+| Grumman E-2 Hawkeye | 📋 Planned | — | Twin-propeller radar plane that flies from aircraft carriers. For a future AWACS pack. |
+
 ---
 
 ## 🇫🇷 France
@@ -112,7 +119,7 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Tupolev Tu-16 | 🔧 In progress | — | Twin-jet Cold War bomber. |
-| Tupolev Tu-95 | 📋 Planned | — | Huge four-engine propeller bomber with a 50 m wing. A popular request. |
+| Tupolev Tu-95 | 🔧 In progress | — | Huge four-engine propeller bomber with a 50 m wing. A popular request. |
 
 ---
 
