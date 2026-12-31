@@ -76,7 +76,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Northrop Grumman B-2 Spirit | 📋 Planned | — | Full-size stealth bomber, 30 cells across. Cruise missiles, 16 guided bombs, or two giant bombs for breaking mountain bases. |
+| Northrop Grumman B-2 Spirit | 🔧 In progress | — | Full-size stealth bomber, 30 cells across. Cruise missiles, 16 guided bombs, or two giant bombs for breaking mountain bases. |
 
 ---
 
