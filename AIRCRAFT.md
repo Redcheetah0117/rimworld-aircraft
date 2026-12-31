@@ -107,6 +107,13 @@ Adding an aircraft:
 | Mikoyan-Gurevich MiG-21 | ✅ Released | [*Cold War Classics: A-4, A-7, F-4 & MiG-21*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866873789) | Small, fast Cold War interceptor with some light strike. |
 | Sukhoi Su-57 | 🔧 In progress | — | Russian stealth fighter that trades some stealth for more missiles. |
 
+### Bombers
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Tupolev Tu-16 | 📋 Planned | — | Twin-jet Cold War bomber. |
+| Tupolev Tu-95 | 📋 Planned | — | Huge four-engine propeller bomber with a 50 m wing. A popular request. |
+
 ---
 
 ## 🇯🇵 Japan
