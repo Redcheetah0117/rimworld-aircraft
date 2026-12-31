@@ -105,7 +105,7 @@ Adding an aircraft:
 | Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
 | Sukhoi Su-34 | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. |
 | Mikoyan-Gurevich MiG-21 | 🔧 In progress | — | Small, fast Cold War interceptor with some light strike. |
-| Sukhoi Su-57 | 💡 Interested | — | Russian stealth fighter. A maybe. |
+| Sukhoi Su-57 | 🔧 In progress | — | Russian stealth fighter that trades some stealth for more missiles. |
 
 ---
 
