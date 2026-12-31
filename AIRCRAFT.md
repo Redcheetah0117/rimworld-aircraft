@@ -111,7 +111,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Tupolev Tu-16 | 📋 Planned | — | Twin-jet Cold War bomber. |
+| Tupolev Tu-16 | 🔧 In progress | — | Twin-jet Cold War bomber. |
 | Tupolev Tu-95 | 📋 Planned | — | Huge four-engine propeller bomber with a 50 m wing. A popular request. |
 
 ---
