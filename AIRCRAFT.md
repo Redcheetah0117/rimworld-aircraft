@@ -68,9 +68,9 @@ Adding an aircraft:
 | Douglas A-4 Skyhawk | ✅ Released | [*Cold War Classics: A-4, A-7, F-4 & MiG-21*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866873789) | The Australian Navy's A-4G: a light bomber that can also refuel other jets in flight. |
 | McDonnell Douglas F-4 Phantom II | ✅ Released | [*Cold War Classics: A-4, A-7, F-4 & MiG-21*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866873789) | The F-4E as flown by Australia: a two-seat mix of interceptor and bomber. |
 | LTV A-7 Corsair II | ✅ Released | [*Cold War Classics: A-4, A-7, F-4 & MiG-21*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866873789) | The US Navy's A-7E: a single-seat Cold War bomber with a heavy load for its size. |
-| Lockheed F-117 Nighthawk | 🔧 In progress | — | Stealth attack jet that carries its bombs inside. |
-| Lockheed Martin F-35A Lightning II | 🔧 In progress | — | Single-seat stealth multirole fighter. |
-| Lockheed Martin F-22 Raptor | 🔧 In progress | — | Single-seat stealth air superiority fighter. |
+| Lockheed F-117 Nighthawk | ✅ Released | [*Stealth Fighter Pack: F-117, F-35, F-22 & Su-57*](https://steamcommunity.com/sharedfiles/filedetails/?id=3867425943) | Stealth attack jet that carries its bombs inside. |
+| Lockheed Martin F-35A Lightning II | ✅ Released | [*Stealth Fighter Pack: F-117, F-35, F-22 & Su-57*](https://steamcommunity.com/sharedfiles/filedetails/?id=3867425943) | Single-seat stealth multirole fighter. |
+| Lockheed Martin F-22 Raptor | ✅ Released | [*Stealth Fighter Pack: F-117, F-35, F-22 & Su-57*](https://steamcommunity.com/sharedfiles/filedetails/?id=3867425943) | Single-seat stealth air superiority fighter. |
 
 ### Bombers
 
@@ -112,7 +112,7 @@ Adding an aircraft:
 | Mikoyan MiG-29 | ✅ Released | [*Modern Workhorses: F-16, MiG-29 & F-2A*](https://steamcommunity.com/sharedfiles/filedetails/?id=3865547623) | Twin-engine fighter that can use rough runways. Carries air-to-air missiles, unguided bombs and rockets, and a 30 mm cannon. |
 | Sukhoi Su-34 | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Heavy strike jet with an armoured side-by-side cockpit and very large guided bombs. |
 | Mikoyan-Gurevich MiG-21 | ✅ Released | [*Cold War Classics: A-4, A-7, F-4 & MiG-21*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866873789) | Small, fast Cold War interceptor with some light strike. |
-| Sukhoi Su-57 | 🔧 In progress | — | Russian stealth fighter that trades some stealth for more missiles. |
+| Sukhoi Su-57 | ✅ Released | [*Stealth Fighter Pack: F-117, F-35, F-22 & Su-57*](https://steamcommunity.com/sharedfiles/filedetails/?id=3867425943) | Russian stealth fighter that trades some stealth for more missiles. |
 
 ### Bombers
 
