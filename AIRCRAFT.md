@@ -142,3 +142,13 @@ Adding an aircraft:
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
 | Panavia Tornado | ✅ Released | [*Heavy Hitters: F-15, Su-34 & Tornado*](https://steamcommunity.com/sharedfiles/filedetails/?id=3866284735) | Swing-wing strike jet for low-level attacks and area denial. |
+
+---
+
+## 🇸🇪 Sweden
+
+### Airborne Early Warning (AWACS)
+
+| Aircraft | Status | Mod | Notes |
+|---|---|---|---|
+| Saab 340 AEW&C | 📋 Planned | — | Small twin-propeller radar plane with a long bar-shaped radar on its back. For a future AWACS pack. |
