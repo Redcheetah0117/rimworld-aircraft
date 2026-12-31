@@ -70,7 +70,7 @@ Adding an aircraft:
 | LTV A-7 Corsair II | 🔧 In progress | — | The US Navy's A-7E: a single-seat Cold War bomber with a heavy load for its size. |
 | Lockheed F-117 Nighthawk | 🔧 In progress | — | Stealth attack jet that carries its bombs inside. |
 | Lockheed Martin F-35A Lightning II | 🔧 In progress | — | Single-seat stealth multirole fighter. |
-| Lockheed Martin F-22 Raptor | 💡 Interested | — | Stealth air superiority fighter. A maybe. |
+| Lockheed Martin F-22 Raptor | 🔧 In progress | — | Single-seat stealth air superiority fighter. |
 
 ### Bombers
 
