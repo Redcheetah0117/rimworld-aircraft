@@ -51,7 +51,7 @@ Section to copy:
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| RHIB | 📋 Planned | — | Small, fast rigid inflatable boat for patrols and boarding parties. |
+| RHIB | 🔧 In progress | — | Small, fast rigid inflatable boat for patrols and boarding parties. |
 
 ### Landing & Transport
 
