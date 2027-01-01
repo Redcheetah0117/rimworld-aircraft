@@ -119,9 +119,9 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Tupolev Tu-16 | 🔧 In progress | — | Twin-jet Cold War bomber. |
-| Tupolev Tu-22M3 | 🔧 In progress | — | Fast swing-wing bomber with huge anti-ship missiles. |
-| Tupolev Tu-95 | 🔧 In progress | — | Huge four-engine propeller bomber with a 50 m wing. A popular request. |
+| Tupolev Tu-16 | ✅ Released | [*Red Menace, part 1: Strategic Bombers*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868081415) | Twin-jet Cold War bomber. |
+| Tupolev Tu-22M3 | ✅ Released | [*Red Menace, part 1: Strategic Bombers*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868081415) | Fast swing-wing bomber with huge anti-ship missiles. |
+| Tupolev Tu-95 | ✅ Released | [*Red Menace, part 1: Strategic Bombers*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868081415) | Huge four-engine propeller bomber with a 50 m wing. A popular request. |
 
 ---
 
