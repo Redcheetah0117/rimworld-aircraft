@@ -57,7 +57,7 @@ Section to copy:
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| SEALION | 📋 Planned | — | Semi-submersible that rides low in the water to slip a boarding team in under enemy turrets, like a stealth jet at sea. |
+| SEALION | 🔧 In progress | — | Semi-submersible that rides low in the water to slip a boarding team in under enemy turrets, like a stealth jet at sea. |
 | LCAC | 💡 Interested | — | Hovercraft that carries heavy cargo and vehicles from water straight onto land. |
 
 ## 🌐 Other
