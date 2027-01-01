@@ -103,7 +103,7 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Kamov Ka-226 | 🔧 In progress | — | Coaxial-rotor light utility helicopter with swappable passenger, cargo and other cabin modules. |
+| Kamov Ka-226 | 📋 Planned | — | Coaxial-rotor light utility helicopter with swappable passenger, cargo and other cabin modules. |
 
 ### Fighter Jets
 
