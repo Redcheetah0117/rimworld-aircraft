@@ -82,8 +82,8 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
+| Grumman E-2 Hawkeye | 🔧 In progress | — | Twin-propeller radar plane that flies from aircraft carriers. For a future AWACS pack. |
 | Boeing E-3 Sentry | 📋 Planned | — | Four-engine jet with a large radar dish on its back. For a future AWACS pack. |
-| Grumman E-2 Hawkeye | 📋 Planned | — | Twin-propeller radar plane that flies from aircraft carriers. For a future AWACS pack. |
 
 ---
 
