@@ -66,4 +66,4 @@ Section to copy:
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| Narco-sub | 💡 Interested | — | Homemade low-profile smuggling boat. A cheap, slow, unarmed early option with lots of cargo space. |
+| Narco-sub | 🔧 In progress | — | Homemade low-profile smuggling boat. A cheap, slow, unarmed early option with lots of cargo space. |
