@@ -51,13 +51,13 @@ Section to copy:
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| RHIB | 🔧 In progress | — | Small, fast rigid inflatable boat for patrols and boarding parties. |
+| RHIB | ✅ Released | [*Silent Shores: RHIB, SEALION & Narco-Sub*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868907673) | Small, fast rigid inflatable boat for patrols and boarding parties. A Chinook or C-130 can carry it to the sea. |
 
 ### Landing & Transport
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| SEALION | 🔧 In progress | — | Semi-submersible that rides low in the water to slip a boarding team in under enemy turrets, like a stealth jet at sea. |
+| SEALION | ✅ Released | [*Silent Shores: RHIB, SEALION & Narco-Sub*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868907673) | Semi-submersible that rides low in the water to slip a boarding team in under enemy turrets, like a stealth jet at sea. |
 | LCAC | 💡 Interested | — | Hovercraft that carries heavy cargo and vehicles from water straight onto land. |
 
 ## 🌐 Other
@@ -66,4 +66,4 @@ Section to copy:
 
 | Watercraft | Status | Mod | Notes |
 |---|---|---|---|
-| Narco-sub | 🔧 In progress | — | Homemade low-profile smuggling boat. A cheap, slow, unarmed early option with lots of cargo space. |
+| Narco-sub | ✅ Released | [*Silent Shores: RHIB, SEALION & Narco-Sub*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868907673) | Homemade low-profile smuggling boat. A cheap, slow, unarmed early option with lots of cargo space. |
