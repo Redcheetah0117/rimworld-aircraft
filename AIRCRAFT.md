@@ -82,8 +82,8 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Boeing E-3 Sentry | 🔧 In progress | — | Four-engine jet with a large radar dish on its back. For a future AWACS pack. |
-| Grumman E-2 Hawkeye | 🔧 In progress | — | Twin-propeller radar plane that flies from aircraft carriers. For a future AWACS pack. |
+| Boeing E-3 Sentry | ✅ Released | [*AWACS Pack: E-2, E-3 & Saab 340*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868342890) | Four-engine jet with a large radar dish on its back. |
+| Grumman E-2 Hawkeye | ✅ Released | [*AWACS Pack: E-2, E-3 & Saab 340*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868342890) | Twin-propeller radar plane that flies from aircraft carriers. |
 
 ---
 
@@ -151,4 +151,4 @@ Adding an aircraft:
 
 | Aircraft | Status | Mod | Notes |
 |---|---|---|---|
-| Saab 340 AEW&C | 🔧 In progress | — | Small twin-propeller radar plane with a long bar-shaped radar on its back. For a future AWACS pack. |
+| Saab 340 AEW&C | ✅ Released | [*AWACS Pack: E-2, E-3 & Saab 340*](https://steamcommunity.com/sharedfiles/filedetails/?id=3868342890) | Small twin-propeller radar plane with a long bar-shaped radar on its back. |
